@@ -1,0 +1,28 @@
+<div class="contenedor">
+  <h2>Alumnos matriculados en: {{ asignatura?.nombre }}</h2>
+
+  <p class="contador">Total alumnos: {{ matriculas.length }}</p>
+
+  <table class="tabla-datos">
+    <thead>
+      <tr>
+        <th>ID Alumno</th>
+        <th>Nombre</th>
+        <th>Nota Media</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (matricula of matriculas; track matricula.idMat) {
+      <tr>
+        <td>{{ matricula.alumno.id }}</td>
+        <td>{{ matricula.alumno.nombre }} {{ matricula.alumno.apellidos }}</td>
+        <td><span class="etiqueta nota">{{ matricula.notaMedia }}</span></td>
+      </tr>
+      }
+    </tbody>
+  </table>
+
+  <div class="acciones-retorno">
+    <a [routerLink]="['/asignatura']" class="btn-volver">Volver a Asignaturas</a>
+  </div>
+</div>

@@ -1,0 +1,28 @@
+<div class="contenedor">
+  <h2>Tabla de Profesores</h2>
+
+  <p class="contador">Total profesores: {{ profesores.length }}</p>
+
+  <table class="tabla-datos">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Apellidos</th>
+        <th>Especialidad</th>
+      </tr>
+    </thead>
+    <tbody>
+
+      @for (profesor of profesores; track profesor.id) {
+        <tr>
+          <td>{{ profesor.id }}</td>
+          <td><a [routerLink]="['/profesor', profesor.id]" class="detail-link"><strong>{{ profesor.nombre }}</strong></a></td>
+          <td>{{ profesor.apellidos }}</td>
+          <td><span class="etiqueta">{{ profesor.especialidad }}</span></td>
+        </tr>
+      }
+
+    </tbody>
+  </table>
+</div>

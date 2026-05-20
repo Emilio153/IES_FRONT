@@ -1,0 +1,26 @@
+<div class="contenedor">
+  <h2>Tabla de Alumnos Matriculados</h2>
+
+  <p class="contador">Total alumnos: {{ alumnos.length }}</p>
+
+  <table class="tabla-datos">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Apellidos</th>
+        <th>iPasen</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (alumno of alumnos; track alumno.id) {
+      <tr>
+        <td>{{ alumno.id }}</td>
+        <td><a [routerLink]="['/alumno', alumno.id]" class="detail-link"><strong>{{ alumno.nombre }}</strong></a></td>
+        <td>{{ alumno.apellidos }}</td>
+        <td><span class="etiqueta">{{ alumno.ipasen }}</span></td>
+      </tr>
+        }
+    </tbody>
+  </table>
+</div>

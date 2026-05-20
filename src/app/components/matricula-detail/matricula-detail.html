@@ -1,0 +1,22 @@
+<div class="contenedor detail-view" *ngIf="matricula">
+  <h2>Detalles de la Matrícula</h2>
+  
+  <div class="card">
+    <div class="card-header" style="background: #9b59b6;">
+      <h3>Matrícula ID: {{ matricula.idMat }}</h3>
+    </div>
+    <div class="card-body">
+      <p><strong>Alumno:</strong> {{ matricula.alumno.nombre }} {{ matricula.alumno.apellidos }} (ID: {{ matricula.alumno.id }})</p>
+      <p><strong>Asignatura:</strong> {{ matricula.asignatura.nombre }} (ID: {{ matricula.asignatura.id }})</p>
+      <p><strong>Curso:</strong> {{ matricula.curso }}º</p>
+      <p><strong>Nota Media:</strong> <span class="etiqueta" style="background: #f1c40f; color: #333;">{{ matricula.notaMedia }}</span></p>
+    </div>
+    <div class="card-footer">
+      <a routerLink="/matricula" class="btn-back" style="background: #9b59b6;">Volver a la lista</a>
+    </div>
+  </div>
+</div>
+
+<div class="contenedor" *ngIf="!matricula">
+  <p>Cargando datos de la matrícula...</p>
+</div>

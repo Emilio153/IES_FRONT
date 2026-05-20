@@ -1,0 +1,31 @@
+<div class="contenedor">
+  <h2>Tabla de Asignaturas</h2>
+
+  <p class="contador">Total asignaturas: {{ asignaturas.length }}</p>
+
+  <table class="tabla-datos">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Horas</th>
+        <th>Alumnos</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (asignatura of asignaturas; track asignatura.id) {
+      <tr>
+        <td>{{ asignatura.id }}</td>
+        <td><a [routerLink]="['/asignatura', asignatura.id]" class="detail-link"><strong>{{ asignatura.nombre
+              }}</strong></a></td>
+        <td><span class="etiqueta">{{ asignatura.horas }} h</span></td>
+        <td>
+          <button [routerLink]="['/asignatura', asignatura.id, 'alumnos']" type="button" class="btn-ver-alumnos">
+            Ver alumnos
+          </button>
+        </td>
+      </tr>
+      }
+    </tbody>
+  </table>
+</div>

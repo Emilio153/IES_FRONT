@@ -1,0 +1,20 @@
+<div class="contenedor detail-view" *ngIf="alumno">
+  <h2>Detalles del Alumno</h2>
+  
+  <div class="card">
+    <div class="card-header" style="background: #3498db;">
+      <h3>{{ alumno.nombre }} {{ alumno.apellidos }}</h3>
+    </div>
+    <div class="card-body">
+      <p><strong>ID:</strong> {{ alumno.id }}</p>
+      <p><strong>iPasen:</strong> <span class="ipasen">{{ alumno.ipasen }}</span></p>
+    </div>
+    <div class="card-footer">
+      <a routerLink="/alumno" class="btn-back" style="background: #3498db;">Volver a la lista</a>
+    </div>
+  </div>
+</div>
+
+<div class="contenedor" *ngIf="!alumno">
+  <p>Cargando datos del alumno...</p>
+</div>

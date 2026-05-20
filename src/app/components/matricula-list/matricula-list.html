@@ -1,0 +1,35 @@
+<div class="contenedor">
+  <h2>Tabla de Matrículas</h2>
+
+  <div class="acciones-filtro">
+    <button (click)="toggleFiltro(false)" [class.activo]="!mostrarSoloAprobados" class="btn-filtro">Todas</button>
+    <button (click)="toggleFiltro(true)" [class.activo]="mostrarSoloAprobados" class="btn-filtro">Solo
+      Aprobados</button>
+  </div>
+
+  <p class="contador">Total matrículas: {{ matriculas.length }}</p>
+
+  <table class="tabla-datos">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Alumno</th>
+        <th>Asignatura</th>
+        <th>Curso</th>
+        <th>Nota Media</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (matricula of matriculas; track matricula.idMat) {
+      <tr>
+        <td><a [routerLink]="['/matricula', matricula.idMat]" class="detail-link"><strong>{{ matricula.idMat
+              }}</strong></a></td>
+        <td>{{ matricula.alumno.nombre }} {{ matricula.alumno.apellidos }}</td>
+        <td>{{ matricula.asignatura.nombre }}</td>
+        <td>{{ matricula.curso }}º</td>
+        <td><span class="etiqueta nota">{{ matricula.notaMedia }}</span></td>
+      </tr>
+      }
+    </tbody>
+  </table>
+</div>

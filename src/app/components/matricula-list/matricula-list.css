@@ -1,0 +1,127 @@
+.contenedor {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h2 {
+  color: #2c3e50;
+  border-bottom: 2px solid #9b59b6;
+  /* Morado para matrículas */
+  padding-bottom: 10px;
+}
+
+.contador {
+  color: #7f8c8d;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.tabla-datos {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tabla-datos th,
+.tabla-datos td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.tabla-datos th {
+  background-color: #9b59b6;
+  /* Morado */
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.tabla-datos tbody tr:hover {
+  background-color: #f5eef8;
+}
+
+strong {
+  color: #333;
+}
+
+.etiqueta {
+  font-size: 0.85rem;
+  color: #fff;
+  background-color: #2c3e50;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.etiqueta.nota {
+  background-color: #f1c40f;
+  color: #333;
+  font-weight: bold;
+}
+
+.acciones-filtro {
+  margin-bottom: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+/* Botón con borde morado y efectos hover modernos */
+.btn-filtro {
+  padding: 8px 16px;
+  border: 2px solid #9b59b6;
+  /* Borde morado a juego */
+  background: transparent;
+  color: #9b59b6;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-filtro:hover {
+  background: rgba(155, 89, 182, 0.1);
+  /* Efecto cristal morado al pasar el ratón */
+}
+
+/* Estilo del botón seleccionado */
+.btn-filtro.activo {
+  background: #9b59b6;
+  color: white;
+  box-shadow: 0 2px 8px rgba(155, 89, 182, 0.4);
+}
+
+.alerta-filtro {
+  margin: 15px 0;
+  padding: 12px;
+  background-color: #fdf2e9;
+  border-left: 4px solid #e67e22;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.alerta-filtro span {
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+.btn-limpiar {
+  background-color: #e67e22;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.btn-limpiar:hover {
+  background-color: #d35400;
+}

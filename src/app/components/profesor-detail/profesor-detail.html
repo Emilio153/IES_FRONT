@@ -1,0 +1,20 @@
+<div class="contenedor detail-view" *ngIf="profesor">
+  <h2>Detalles del Profesor</h2>
+  
+  <div class="card">
+    <div class="card-header" style="background: #27ae60;">
+      <h3>{{ profesor.nombre }} {{ profesor.apellidos }}</h3>
+    </div>
+    <div class="card-body">
+      <p><strong>ID:</strong> {{ profesor.id }}</p>
+      <p><strong>Especialidad:</strong> <span class="especialidad">{{ profesor.especialidad }}</span></p>
+    </div>
+    <div class="card-footer">
+      <a routerLink="/profesor" class="btn-back" style="background: #27ae60;">Volver a la lista</a>
+    </div>
+  </div>
+</div>
+
+<div class="contenedor" *ngIf="!profesor">
+  <p>Cargando datos del profesor...</p>
+</div>
